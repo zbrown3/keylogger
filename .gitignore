@@ -1,0 +1,4 @@
+key_log.txt
+venv/
+.venv/
+*.swp
